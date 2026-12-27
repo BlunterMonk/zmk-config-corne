@@ -150,10 +150,10 @@
 
         starcitizen {
             bindings = <
-&kp Y   &kp N1  &kp N2  &trans  &kp NUMBER_3  &kp NUMBER_4    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans        &trans          &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans        &trans          &trans  &trans  &trans  &trans  &trans  &trans
-                        &trans  &trans        &trans          &trans  &trans  &trans
+&kp Y   &kp N1  &kp N2  &trans  &kp NUMBER_3  &kp NUMBER_4    &trans  &trans  &trans   &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans        &trans          &trans  &trans  &trans   &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans        &trans          &trans  &trans  &trans   &trans  &trans  &trans
+                        &trans  &trans        &trans          &kp F1  &kp F9  &kp F10
             >;
         };
 
